@@ -8,6 +8,7 @@ def key_value_of_dictonary(di):
 
 
 
+
 dictonary = {"name" : "bittu",
                 "age"  : 17,
                 "class": 11}
